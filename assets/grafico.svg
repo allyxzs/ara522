@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="460" viewBox="0 0 820 460" role="img" aria-label="Orçamento da demo do ARA 522">
+<rect width="820" height="460" fill="#eef3e4"/>
+<text x="40" y="48" font-family="Georgia,serif" font-size="26" fill="#1d3a2a">ARA 522 — Finanças Pessoais</text>
+<text x="40" y="74" font-family="Georgia,serif" font-size="14" fill="#4c6653">Despesas por categoria · dados fictícios da demo</text>
+<text x="40" y="118" font-family="Georgia,serif" font-size="15" fill="#1d3a2a">Moradia</text>
+<rect x="220" y="104" width="400" height="16" rx="4" fill="#d9e4c8"/>
+<rect x="220" y="104" width="400" height="16" rx="4" fill="#2e6b46"/>
+<text x="635" y="118" font-family="Georgia,serif" font-size="13" fill="#1d3a2a">36,9%</text>
+<text x="40" y="152" font-family="Georgia,serif" font-size="15" fill="#1d3a2a">Poupança</text>
+<rect x="220" y="138" width="400" height="16" rx="4" fill="#d9e4c8"/>
+<rect x="220" y="138" width="273" height="16" rx="4" fill="#2e6b46"/>
+<text x="635" y="152" font-family="Georgia,serif" font-size="13" fill="#1d3a2a">25,1%</text>
+<text x="40" y="186" font-family="Georgia,serif" font-size="15" fill="#1d3a2a">Alimentação</text>
+<rect x="220" y="172" width="400" height="16" rx="4" fill="#d9e4c8"/>
+<rect x="220" y="172" width="200" height="16" rx="4" fill="#2e6b46"/>
+<text x="635" y="186" font-family="Georgia,serif" font-size="13" fill="#1d3a2a">18,4%</text>
+<text x="40" y="220" font-family="Georgia,serif" font-size="15" fill="#1d3a2a">Lazer</text>
+<rect x="220" y="206" width="400" height="16" rx="4" fill="#d9e4c8"/>
+<rect x="220" y="206" width="109" height="16" rx="4" fill="#2e6b46"/>
+<text x="635" y="220" font-family="Georgia,serif" font-size="13" fill="#1d3a2a">10,1%</text>
+<text x="40" y="254" font-family="Georgia,serif" font-size="15" fill="#1d3a2a">Transporte</text>
+<rect x="220" y="240" width="400" height="16" rx="4" fill="#d9e4c8"/>
+<rect x="220" y="240" width="82" height="16" rx="4" fill="#2e6b46"/>
+<text x="635" y="254" font-family="Georgia,serif" font-size="13" fill="#1d3a2a">7,5%</text>
+<text x="40" y="288" font-family="Georgia,serif" font-size="15" fill="#1d3a2a">Assinaturas</text>
+<rect x="220" y="274" width="400" height="16" rx="4" fill="#d9e4c8"/>
+<rect x="220" y="274" width="22" height="16" rx="4" fill="#2e6b46"/>
+<text x="635" y="288" font-family="Georgia,serif" font-size="13" fill="#1d3a2a">2,0%</text>
+<text x="40" y="324" font-family="Georgia,serif" font-size="17" fill="#1d3a2a">Progresso das metas</text>
+<text x="40" y="352" font-family="Georgia,serif" font-size="15" fill="#1d3a2a">Reserva de emergência</text>
+<rect x="220" y="338" width="400" height="16" rx="8" fill="#d9e4c8"/>
+<rect x="220" y="338" width="160" height="16" rx="8" fill="#b07d2b"/>
+<text x="635" y="352" font-family="Georgia,serif" font-size="13" fill="#1d3a2a">40,0% · 12 meses</text>
+<text x="40" y="386" font-family="Georgia,serif" font-size="15" fill="#1d3a2a">Viagem</text>
+<rect x="220" y="372" width="400" height="16" rx="8" fill="#d9e4c8"/>
+<rect x="220" y="372" width="120" height="16" rx="8" fill="#b07d2b"/>
+<text x="635" y="386" font-family="Georgia,serif" font-size="13" fill="#1d3a2a">30,0% · 8 meses</text>
+<text x="40" y="440" font-family="Georgia,serif" font-size="12" fill="#6b7d5c">Não é recomendação de investimento. Gráfico gerado pelo próprio ARA 522 (comando grafico).</text>
+</svg>
